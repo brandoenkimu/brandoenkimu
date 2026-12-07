@@ -16,16 +16,26 @@ jobs:
 
       - name: Download stats cards
         run: |
+          set -euo pipefail
           mkdir -p assets/stats assets/repos
           BASE=https://github-readme-stats-bentely.vercel.app
+          STYLE="theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true"
 
-          curl -fsSL "$BASE/api?username=brandoenkimu&show_icons=true&count_private=true&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true&rank_icon=github" -o assets/stats/github-stats.svg
-          curl -fsSL "$BASE/api/top-langs/?username=brandoenkimu&layout=donut-vertical&langs_count=8&theme=tokyonight&title_color=38BDF8&text_color=E2E8F0&bg_color=0B1020&hide_border=true" -o assets/stats/top-languages.svg
+          curl -fsSL "$BASE/api?username=brandoenkimu&show_icons=true&count_private=true&rank_icon=github&$STYLE" -o assets/stats/github-stats.new.svg
+          curl -fsSL "$BASE/api/top-langs/?username=brandoenkimu&layout=donut-vertical&langs_count=8&$STYLE" -o assets/stats/top-languages.new.svg
 
           for pair in elimu:elimu Nyota:nyota CircularAI:circularai; do
             repo="${pair%%:*}"
             file="${pair##*:}"
-            curl -fsSL "$BASE/api/pin/?username=brandoenkimu&repo=$repo&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true" -o "assets/repos/$file.svg"
+            curl -fsSL "$BASE/api/pin/?username=brandoenkimu&repo=$repo&$STYLE" -o "assets/repos/$file.new.svg"
+          done
+
+          # Only keep files that really are SVG cards and not error pages
+          for f in assets/stats/*.new.svg assets/repos/*.new.svg; do
+            if ! grep -q "<svg" "$f"; then
+              echo "Not an SVG: $f"; cat "$f"; exit 1
+            fi
+            mv "$f" "${f%.new.svg}.svg"
           done
 
       - name: Commit changes
@@ -33,5 +43,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add assets
-          git diff --cached --quiet || git commit -m "Update stats cards"
-          git push
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update stats cards"
+            git pull --rebase
+            git push
+          fi
