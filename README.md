@@ -191,13 +191,13 @@ the markets with the same discipline: clear systems, measured risk, and continuo
 <div align="center">
 
 <a href="https://github.com/brandoenkimu/elimu">
-<img src="https://github-readme-stats-two-lac-70.vercel.app/api/pin/?username=brandoenkimu&repo=elimu&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true" alt="Elimu repo card" />
+<img src="https://github-readme-stats-bentely.vercel.app/api/pin/?username=brandoenkimu&repo=elimu&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true" alt="Elimu repo card" />
 </a>
 <a href="https://github.com/brandoenkimu/Nyota">
-<img src="https://github-readme-stats-two-lac-70.vercel.app/api/pin/?username=brandoenkimu&repo=Nyota&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true" alt="Nyota repo card" />
+<img src="https://github-readme-stats-bentely.vercel.app/api/pin/?username=brandoenkimu&repo=Nyota&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true" alt="Nyota repo card" />
 </a>
 <a href="https://github.com/brandoenkimu/CircularAI">
-<img src="https://github-readme-stats-two-lac-70.vercel.app/api/pin/?username=brandoenkimu&repo=CircularAI&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true" alt="CircularAI repo card" />
+<img src="https://github-readme-stats-bentely.vercel.app/api/pin/?username=brandoenkimu&repo=CircularAI&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true" alt="CircularAI repo card" />
 </a>
 
 </div>
@@ -216,8 +216,8 @@ the markets with the same discipline: clear systems, measured risk, and continuo
 
 <div align="center">
 
-<img height="190" alt="GitHub stats" src="https://github-readme-stats-two-lac-70.vercel.app/api?username=brandoenkimu&show_icons=true&count_private=true&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true&rank_icon=github" />
-<img height="190" alt="Top languages" src="https://github-readme-stats-two-lac-70.vercel.app/api/top-langs/?username=brandoenkimu&layout=donut-vertical&langs_count=8&theme=tokyonight&title_color=38BDF8&text_color=E2E8F0&bg_color=0B1020&hide_border=true" />
+<img height="190" alt="GitHub stats" src="https://github-readme-stats-bentely.vercel.app/api?username=brandoenkimu&show_icons=true&count_private=true&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true&rank_icon=github" />
+<img height="190" alt="Top languages" src="https://github-readme-stats-bentely.vercel.app/api/top-langs/?username=brandoenkimu&layout=donut-vertical&langs_count=8&theme=tokyonight&title_color=38BDF8&text_color=E2E8F0&bg_color=0B1020&hide_border=true" />
 
 <br/><br/>
 
