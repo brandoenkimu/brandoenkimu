@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560">
+  <rect width="800" height="560" rx="16" fill="#0B1020"/>
+  <rect x="20" y="20" width="760" height="520" rx="10" fill="none" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="32" y="32" width="736" height="496" rx="6" fill="none" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="400" y="110" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="700" fill="#38BDF8" letter-spacing="4">CERTIFICATE OF COMPLETION</text>
+  <line x1="260" y1="135" x2="540" y2="135" stroke="#38BDF8" stroke-opacity="0.6"/>
+  <text x="400" y="185" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#94A3B8">This certifies that</text>
+  <text x="400" y="245" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#E2E8F0">Brandon Kimutai</text>
+  <text x="400" y="295" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#94A3B8">has successfully completed</text>
+  <text x="400" y="340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" fill="#38BDF8">Full-Stack Web Development</text>
+  <text x="400" y="420" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#64748B">Issued by Your Platform · Date placeholder</text>
+  <circle cx="400" cy="478" r="22" fill="none" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="400" cy="478" r="8" fill="#38BDF8"/>
+</svg>

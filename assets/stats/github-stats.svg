@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195">
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="#0B1020" stroke="#1E293B"/>
+  <text x="25" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#38BDF8">GitHub Stats (placeholder)</text>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="90" y="92" font-size="26" font-weight="700" fill="#8B5CF6">---</text>
+    <text x="90" y="116" font-size="12" fill="#E2E8F0">Total Stars</text>
+    <text x="248" y="92" font-size="26" font-weight="700" fill="#8B5CF6">---</text>
+    <text x="248" y="116" font-size="12" fill="#E2E8F0">Total Commits</text>
+    <text x="406" y="92" font-size="26" font-weight="700" fill="#8B5CF6">---</text>
+    <text x="406" y="116" font-size="12" fill="#E2E8F0">Pull Requests</text>
+  </g>
+  <line x1="165" y1="60" x2="165" y2="135" stroke="#1E293B"/>
+  <line x1="330" y1="60" x2="330" y2="135" stroke="#1E293B"/>
+  <text x="25" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94A3B8">Replace this with your own stats card once your deployment is live.</text>
+</svg>
