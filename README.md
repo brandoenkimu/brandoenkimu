@@ -136,6 +136,20 @@ the markets with the same discipline: clear systems, measured risk, and continuo
 
 ---
 
+## Certifications
+
+<div align="center">
+
+<img src="assets/certs/flutter.svg" width="380" alt="Flutter and Dart certificate" />
+<img src="assets/certs/fullstack.svg" width="380" alt="Full-stack web development certificate" />
+<br/><br/>
+<img src="assets/certs/ai.svg" width="380" alt="Applied AI and machine learning certificate" />
+<img src="assets/certs/markets.svg" width="380" alt="Market analysis certificate" />
+
+</div>
+
+---
+
 ## Tech Stack
 
 <div align="center">
@@ -177,10 +191,13 @@ the markets with the same discipline: clear systems, measured risk, and continuo
 <div align="center">
 
 <a href="https://github.com/brandoenkimu/elimu">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=brandoenkimu&repo=elimu&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true" />
+<img src="assets/repos/elimu.svg" width="495" alt="Elimu repo card" />
 </a>
 <a href="https://github.com/brandoenkimu/Nyota">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=brandoenkimu&repo=Nyota&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true" />
+<img src="assets/repos/nyota.svg" width="495" alt="Nyota repo card" />
+</a>
+<a href="https://github.com/brandoenkimu/CircularAI">
+<img src="assets/repos/circularai.svg" width="495" alt="CircularAI repo card" />
 </a>
 
 </div>
@@ -199,20 +216,21 @@ the markets with the same discipline: clear systems, measured risk, and continuo
 
 <div align="center">
 
-<img height="190" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=brandoenkimu&show_icons=true&count_private=true&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true&rank_icon=github" />
-<img height="190" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brandoenkimu&layout=donut-vertical&langs_count=8&theme=tokyonight&title_color=38BDF8&text_color=E2E8F0&bg_color=0B1020&hide_border=true" />
+<img src="assets/stats/github-stats.svg" width="495" alt="GitHub stats" />
+
+<br/><br/>
+
+<img src="assets/trophies/commits.svg" width="200" alt="Commits trophy" />
+<img src="assets/trophies/streak.svg" width="200" alt="Streak trophy" />
+<img src="assets/trophies/stars.svg" width="200" alt="Stars trophy" />
+<br/>
+<img src="assets/trophies/followers.svg" width="200" alt="Followers trophy" />
+<img src="assets/trophies/repos.svg" width="200" alt="Repos trophy" />
+<img src="assets/trophies/projects.svg" width="200" alt="Projects trophy" />
 
 <br/><br/>
 
 <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=brandoenkimu&theme=tokyonight&background=0B1020&border=1E293B&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8&hide_border=true" />
-
-<br/><br/>
-
-<img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=brandoenkimu&theme=tokyo-night&hide_border=true&area=true&bg_color=0B1020&color=E2E8F0&line=38BDF8&point=8B5CF6" />
-
-<br/><br/>
-
-<img alt="Profile trophies" src="https://github-profile-trophy.vercel.app/?username=brandoenkimu&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
 
 </div>
 
