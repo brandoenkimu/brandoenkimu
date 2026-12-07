@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1020,35:1E3A8A,70:1D4ED8,100:7C3AED&amp;height=260&amp;section=header&amp;text=Brandon%20Kimutai&amp;fontSize=56&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Engineer%20%7C%20Full-Stack%20and%20Mobile%20Developer&amp;descSize=20&amp;descAlignY=60&amp;descAlign=50" width="100%" alt="Software engineer header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:1E3A8A,70:1D4ED8,100:7C3AED&height=220&section=header&text=Brandon%20Kimutai&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20and%20Mobile%20Developer&descSize=18&descAlignY=60&descAlign=50" width="100%" alt="Software engineer header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;multiline=true&amp;width=900&amp;height=110&amp;lines=Full-Stack+Software+Engineer;Flutter+%7C+Kotlin+%7C+Java+%7C+React+%7C+Django;Building+scalable+web+and+mobile+products" alt="Engineering typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&width=900&height=100&lines=Full-Stack+Software+Engineer;Flutter+%7C+Kotlin+%7C+Java+%7C+React+%7C+Django;Building+scalable+web+and+mobile+products" alt="Engineering typing animation" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-brandoenkimu-0B1020?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/brandoenkimu)
-[![Repositories](https://img.shields.io/badge/Repositories-Explore-1D4ED8?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/brandoenkimu?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=brandoenkimu&amp;style=for-the-badge&amp;color=7C3AED&amp;label=PROFILE+VIEWS)](https://github.com/brandoenkimu)
+[![GitHub](https://img.shields.io/badge/GitHub-brandoenkimu-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brandoenkimu)
+[![Repositories](https://img.shields.io/badge/Repositories-Explore-1D4ED8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brandoenkimu?tab=repositories)
+[![Profile Views](https://komarev.com/ghpvc/?username=brandoenkimu&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)](https://github.com/brandoenkimu)
 
 </div>
 
@@ -16,9 +16,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1020,50:92400E,100:0B1020&amp;height=220&amp;section=header&amp;text=BOLDTRADER&amp;fontSize=60&amp;fontColor=FBBF24&amp;animation=twinkling&amp;fontAlignY=40&amp;desc=Forex%20%7C%20Crypto%20%7C%20Stocks%20%7C%20Gold&amp;descSize=20&amp;descAlignY=62&amp;descAlign=50" width="100%" alt="BOLDTRADER banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:92400E,100:0B1020&height=160&section=header&text=BOLDTRADER&fontSize=44&fontColor=FBBF24&animation=twinkling&fontAlignY=40&desc=Forex%20%7C%20Crypto%20%7C%20Stocks%20%7C%20Gold&descSize=18&descAlignY=65&descAlign=50" width="100%" alt="BOLDTRADER banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=900&amp;color=FBBF24&amp;center=true&amp;vCenter=true&amp;multiline=true&amp;width=900&amp;height=100&amp;lines=JPY+Pairs+Specialist;XAUUSD+Gold+Trader;BTC+Market+Analyst;Options+%7C+GEX+%7C+Volatility;Risk-First+Execution" alt="Trading typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=FBBF24&center=true&vCenter=true&multiline=true&width=900&height=120&lines=JPY+Pairs+Specialist;XAUUSD+Gold+Trader;BTC+Market+Analyst;Options+%7C+GEX+%7C+Volatility;Risk-First+Execution" alt="Trading typing animation" />
 
 </div>
 
@@ -41,10 +41,10 @@ the markets with the same discipline: clear systems, measured risk, and continuo
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Forex-Major%20Pairs-1D4ED8?style=for-the-badge&amp;logo=tradingview&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Forex-Major%20Pairs-1D4ED8?style=for-the-badge&logo=tradingview&logoColor=white" />
 <img src="https://img.shields.io/badge/JPY-USDJPY%20%7C%20EURJPY%20%7C%20GBPJPY-7C3AED?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Gold-XAUUSD-B45309?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Crypto-BTC-F7931A?style=for-the-badge&amp;logo=bitcoin&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Crypto-BTC-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" />
 <img src="https://img.shields.io/badge/Stocks-Equities-059669?style=for-the-badge" />
 
 </div>
@@ -66,7 +66,7 @@ the markets with the same discipline: clear systems, measured risk, and continuo
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/TradingView-Charting-2962FF?style=for-the-badge&amp;logo=tradingview&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/TradingView-Charting-2962FF?style=for-the-badge&logo=tradingview&logoColor=white" />
 <img src="https://img.shields.io/badge/cTrader-Execution-0E7C86?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Forex%20Options-Hedging%20%26%20Vol-1E3A8A?style=for-the-badge" />
 <img src="https://img.shields.io/badge/GEX-Dealer%20Positioning-7C3AED?style=for-the-badge" />
@@ -177,10 +177,10 @@ the markets with the same discipline: clear systems, measured risk, and continuo
 <div align="center">
 
 <a href="https://github.com/brandoenkimu/elimu">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=brandoenkimu&amp;repo=elimu&amp;theme=tokyonight&amp;title_color=38BDF8&amp;icon_color=8B5CF6&amp;text_color=E2E8F0&amp;bg_color=0B1020&amp;hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=brandoenkimu&repo=elimu&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true" />
 </a>
 <a href="https://github.com/brandoenkimu/Nyota">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=brandoenkimu&amp;repo=Nyota&amp;theme=tokyonight&amp;title_color=38BDF8&amp;icon_color=8B5CF6&amp;text_color=E2E8F0&amp;bg_color=0B1020&amp;hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=brandoenkimu&repo=Nyota&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true" />
 </a>
 
 </div>
@@ -199,20 +199,20 @@ the markets with the same discipline: clear systems, measured risk, and continuo
 
 <div align="center">
 
-<img height="190" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=brandoenkimu&amp;show_icons=true&amp;count_private=true&amp;theme=tokyonight&amp;title_color=38BDF8&amp;icon_color=8B5CF6&amp;text_color=E2E8F0&amp;bg_color=0B1020&amp;hide_border=true&amp;rank_icon=github" />
-<img height="190" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brandoenkimu&amp;layout=donut-vertical&amp;langs_count=8&amp;theme=tokyonight&amp;title_color=38BDF8&amp;text_color=E2E8F0&amp;bg_color=0B1020&amp;hide_border=true" />
+<img height="190" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=brandoenkimu&show_icons=true&count_private=true&theme=tokyonight&title_color=38BDF8&icon_color=8B5CF6&text_color=E2E8F0&bg_color=0B1020&hide_border=true&rank_icon=github" />
+<img height="190" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brandoenkimu&layout=donut-vertical&langs_count=8&theme=tokyonight&title_color=38BDF8&text_color=E2E8F0&bg_color=0B1020&hide_border=true" />
 
 <br/><br/>
 
-<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=brandoenkimu&amp;theme=tokyonight&amp;background=0B1020&amp;border=1E293B&amp;ring=38BDF8&amp;fire=8B5CF6&amp;currStreakLabel=38BDF8&amp;hide_border=true" />
+<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=brandoenkimu&theme=tokyonight&background=0B1020&border=1E293B&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8&hide_border=true" />
 
 <br/><br/>
 
-<img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=brandoenkimu&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true&amp;bg_color=0B1020&amp;color=E2E8F0&amp;line=38BDF8&amp;point=8B5CF6" />
+<img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=brandoenkimu&theme=tokyo-night&hide_border=true&area=true&bg_color=0B1020&color=E2E8F0&line=38BDF8&point=8B5CF6" />
 
 <br/><br/>
 
-<img alt="Profile trophies" src="https://github-profile-trophy.vercel.app/?username=brandoenkimu&amp;theme=onedark&amp;no-frame=true&amp;no-bg=true&amp;margin-w=12&amp;row=1&amp;column=7" />
+<img alt="Profile trophies" src="https://github-profile-trophy.vercel.app/?username=brandoenkimu&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
 
 </div>
 
@@ -233,21 +233,21 @@ the markets with the same discipline: clear systems, measured risk, and continuo
 <div align="center">
 
 <a href="https://github.com/brandoenkimu">
-<img src="https://img.shields.io/badge/GitHub-Profile-0B1020?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Profile-0B1020?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.tradingview.com/u/BoldTraderBentah/">
-<img src="https://img.shields.io/badge/TradingView-BoldTraderBentah-2962FF?style=for-the-badge&amp;logo=tradingview&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/TradingView-BoldTraderBentah-2962FF?style=for-the-badge&logo=tradingview&logoColor=white" />
 </a>
 <a href="https://t.me/Boldtraderbrandon">
-<img src="https://img.shields.io/badge/Telegram-@Boldtraderbrandon-92400E?style=for-the-badge&amp;logo=telegram&amp;logoColor=FBBF24" />
+<img src="https://img.shields.io/badge/Telegram-@Boldtraderbrandon-92400E?style=for-the-badge&logo=telegram&logoColor=FBBF24" />
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3500&amp;pause=1200&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Code.+Build.+Innovate.+Repeat.;Chance+favours+a+ready+mind." alt="Closing tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Code.+Build.+Innovate.+Repeat.;Chance+favours+a+ready+mind." alt="Closing tagline" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7C3AED,50:1D4ED8,100:0B1020&amp;height=120&amp;section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1D4ED8,100:0B1020&height=120&section=footer" width="100%" alt="Footer" />
 
 </div>
